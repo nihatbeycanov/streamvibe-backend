@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/streamvibe?useSSL=false&serverTimezone=UTC
+    username: root
+    password: Nihat1905!
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+jwt:
+  secret: ZmFrZS1zdXBlci1zZWNyZXQtc3RyZWFtdmliZS1qd3Qta2V5LTY0LWJ5dGVzLWxvbmctZm9yLWhzNTEyLWFsZ29yaXRobS0h
+  expiration-ms: 900000
+  refresh-expiration-days: 7
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+app:
+  cors:
+    allowed-origin: http://localhost:3000
